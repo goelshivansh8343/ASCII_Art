@@ -1542,6 +1542,8 @@ for i in range(col):
                 print("#", end="")
             elif j == 85:
                 print("*", end="")
+            elif j==86:
+                print("*",end="")
             else:
                 print("#", end="")
             

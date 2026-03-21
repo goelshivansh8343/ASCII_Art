@@ -20,7 +20,7 @@ This project demonstrates how complex visual patterns can be recreated using onl
 Python
 
 Conditional logic (if–else)
-
+happy hours
 Mathematical computations
 📂 Output
 
